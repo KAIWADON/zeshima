@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For My Zeshu 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #ffe6e6, #fff0f5);
+      color: #333;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    h1 {
+      color: #d6336c;
+      font-size: 2.5em;
+    }
+    p {
+      font-size: 1.2em;
+      max-width: 700px;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+    .button {
+      background-color: #ff6b81;
+      color: white;
+      padding: 12px 30px;
+      margin: 15px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1.1em;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .button:hover {
+      background-color: #ff4757;
+    }
+    .hidden {
+      display: none;
+    }
+    .heart {
+      font-size: 2em;
+      color: red;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.3); }
+      100% { transform: scale(1); }
+    }
+    img.gif {
+      width: 280px;
+      max-width: 90%;
+      border-radius: 15px;
+      margin-top: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <!-- Page 1: Question -->
+  <div id="page1">
+    <h1>Hey Zeshu 💖</h1>
+    <p>Are you still mad at me?</p>
+    <img
+      src="https://media.giphy.com/media/Y4z9olnoVl5QI/giphy.gif"
+      alt="Sad bear"
+      class="gif"
+    />
+    <br />
+    <button class="button" onclick="showPage('apology')">Yes 😔</button>
+    <button class="button" onclick="showPage('letter')">No 😌</button>
+  </div>
+
+  <!-- Page 2: Apology -->
+  <div id="apology" class="hidden">
+    <h1>I'm Really Sorry, Zeshu 😞</h1>
+    <p>
+      I know I hurt you, and I'm truly sorry from the bottom of my heart.
+      You didn’t deserve to feel this way — and I promise I’ll do better.
+    </p>
+    <p>
+      Please don’t let anyone or anything come between us. Our love is real,
+      and I won’t let anything ruin what we have.
+    </p>
+    <p>I love you so much. Always have, always will. 💘</p>
+    <img
+      src="https://media.tenor.com/Qu6GUg0Yx90AAAAi/mocha-cry.gif"
+      alt="Crying bear Mocha"
+      class="gif"
+    />
+    <br />
+    <button class="button" onclick="showPage('letter')">Okei 💕</button>
+  </div>
+
+  <!-- Page 3: Love Letter -->
+  <div id="letter" class="hidden">
+    <h1>To My Everything, Zeshu 💌</h1>
+    <p>
+      My love, if I could bottle up everything I feel for you and give it to
+      you, the stars themselves would blush.
+    </p>
+    <p>
+      You make my heart race, my soul sing, and my world feel so full. You're
+      the kind of beautiful that makes flowers jealous, the kind of special
+      that makes time stop.
+    </p>
+    <p>
+      When I think of you, I smile — and when I see you smile, my whole world
+      lights up. I want to hold your hand through every storm, laugh with you
+      under every sunset, and wake up beside you in every tomorrow.
+    </p>
+    <p class="heart">❤️</p>
+    <p>
+      You're not just my girlfriend — you're my reason, my peace, my home. I
+      love you endlessly, unconditionally, forever, Zeshu.
+    </p>
+    <img
+      src="https://media.tenor.com/gUiu1zyxfzYAAAAi/bear-kiss-bear-kisses.gif"
+      alt="Bear kiss"
+      class="gif"
+    />
+  </div>
+
+  <script>
+    function showPage(pageId) {
+      const pages = ['page1', 'apology', 'letter'];
+      pages.forEach((id) => document.getElementById(id).classList.add('hidden'));
+      document.getElementById(pageId).classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
